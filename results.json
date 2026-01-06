@@ -1,0 +1,142 @@
+{
+  "schema": {
+    "title": {
+      "type": "string",
+      "description": "Product/Ad title or headline",
+      "required": true,
+      "examples": [
+        "iPhone 15 Pro",
+        "Apartment for rent",
+        "Toyota Corolla 2020"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description or summary of the item",
+      "required": false,
+      "examples": [
+        "Latest iPhone model with advanced features",
+        "Spacious 2-bedroom apartment in city center"
+      ]
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in numeric format (without currency symbols)",
+      "required": false,
+      "examples": [
+        999.99,
+        1200,
+        25000
+      ]
+    },
+    "location": {
+      "type": "string",
+      "description": "Location, city, or address information",
+      "required": false,
+      "examples": [
+        "New York, NY",
+        "Paris, France",
+        "123 Main Street"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "Category or type classification",
+      "required": false,
+      "examples": [
+        "Electronics",
+        "Real Estate",
+        "Vehicles",
+        "Jobs"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "description": "Date posted, published, or listed",
+      "required": false,
+      "examples": [
+        "2024-01-15",
+        "2 days ago",
+        "January 2024"
+      ]
+    },
+    "url": {
+      "type": "string",
+      "description": "Full URL to the item listing or page",
+      "required": true,
+      "examples": [
+        "https://example.com/product/123",
+        "https://realestate.com/listing/456"
+      ]
+    },
+    "images": {
+      "type": "array",
+      "description": "List of image URLs associated with the item",
+      "required": false,
+      "items": {
+        "type": "string"
+      },
+      "examples": [
+        [
+          "https://example.com/image1.jpg",
+          "https://example.com/image2.jpg"
+        ]
+      ]
+    }
+  },
+  "count": 3,
+  "timestamp": "2025-12-30T10:32:43.982441",
+  "ads": [
+    {
+      "title": "Appartement 3 pièces 50 m²",
+      "description": "Résidence étudiante à Bobigny - Cher(e)s étudiant(e)s, alternants, Nous sommes heureux de vous présenter la toute nouvelle résidence Stud'en Ville, idéalement située au cœur du nouveau quartier « Cœur de ville » à Bobigny. Si vous recherchez un logement moderne, confortable et parfaitement adapté à votre vie étudiante, vous êtes au bon endroit ! Découvrez nos T3 entièrement meublés à partir de 45 m² situés Boulevard Maurice Thorez offrant un cadre propice à…",
+      "price": 1520,
+      "location": "Bobigny 93000 · Quartier Centre-ville",
+      "category": "Real Estate",
+      "date": "30 décembre 2025",
+      "url": null,
+      "images": [],
+      "_meta": {
+        "source_site": "www.leboncoin.fr",
+        "extraction_confidence": 1.0,
+        "filter_score": 0.0,
+        "schema_valid": true,
+        "validation_errors": null
+      }
+    },
+    {
+      "title": "Appartement 4 pièces 72 m²",
+      "description": "À Bouzigues, à deux pas du port , découvrez ce bel appartement T4 de 72 m2, calme et lumineux, situé dans une petite résidence. Il se compose : d'un séjour spacieux avec un coin cuisine, ouvrant sur un balcon agréable pour profiter des beaux jours,de 3 chambres, dont une suite parentale avec sa propre salle d'eau,d'une salle de bains indépendante,de WC séparés. L'appartement dispose d'un stationnement collectif dans la cours, pratique pour se garer facilement.",
+      "price": 885.0,
+      "location": "Bouzigues 34140",
+      "category": "Real Estate",
+      "date": "26/12/2025",
+      "url": null,
+      "images": [],
+      "_meta": {
+        "source_site": "www.leboncoin.fr",
+        "extraction_confidence": 1.0,
+        "filter_score": 0.0,
+        "schema_valid": true,
+        "validation_errors": null
+      }
+    },
+    {
+      "title": "Studio 1 pièce 19 m²",
+      "description": "Charmant studio lumineux de 19 m2, rénové. Il dispose d'une grande terrasse profonde et agréable, un coin cuisine , une salle d'eau et une pièce à vivre. Localisation idéale À seulement 5 minutes à pied de l'arrêt de tram Occitanie (ligne 1) Proche des universités, commerces et commodités",
+      "price": 550.0,
+      "location": "Montpellier 34090 · Quartier Hôpitaux-Facultés",
+      "category": "Appartement",
+      "date": "27 décembre 2025",
+      "url": null,
+      "images": [],
+      "_meta": {
+        "source_site": "www.leboncoin.fr",
+        "extraction_confidence": 1.0,
+        "filter_score": 0.0,
+        "schema_valid": true,
+        "validation_errors": null
+      }
+    }
+  ]
+}

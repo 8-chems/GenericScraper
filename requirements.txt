@@ -1,0 +1,20 @@
+# Core dependencies
+streamlit
+pyyaml
+requests
+
+# Utilities
+python-dateutil
+
+# Typing/quality (potentially for development)
+types-python-dateutil
+
+# Web scraping and LLM
+beautifulsoup4  # For HTML parsing
+groq  # For LLM API     
+pydantic  # For data validation and schema management
+
+# Additional dependencies that might be needed
+pandas  # For data manipulation in results display
+lxml  # Faster HTML parsing (optional)
+urllib3  # HTTP library
