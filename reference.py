@@ -70,7 +70,7 @@ AD_BLOCK_SELECTORS: dict[str, dict[str, list[str]]] = {
 }
 
 CONFIG = {
-    "groq_api_key": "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",  # os.environ.get("GROQ_API_KEY", ""),
+    "groq_api_key": os.environ.get("GROQ_API_KEY", ""),
     "groq_model": "llama-3.3-70b-versatile",
     "max_tokens_per_chunk": 6000,
     "llm_temperature": 0.1,
